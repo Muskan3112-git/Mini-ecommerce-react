@@ -1,0 +1,72 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+}
+
+/* Page */
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #222;
+}
+
+/* App */
+.app {
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filters input,
+.filters select,
+.filters button {
+  padding: 8px;
+  font-size: 14px;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+/* Product Card */
+.card {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.card h4 {
+  margin: 0 0 8px;
+}
+
+.in {
+  color: green;
+}
+
+.out {
+  color: red;
+}
+
+/* Cart */
+.cart-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.cart-row input {
+  width: 60px;
+}
